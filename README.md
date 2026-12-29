@@ -1,5 +1,3 @@
-[벽돌깨기.html](https://github.com/user-attachments/files/36953347/default.html)
-# steady<!doctype html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
